@@ -1,0 +1,42 @@
+@media (min-width: 0) and ( max-width: 400px ) {
+  nav {
+    width: 400px;
+    height: auto;
+    display: flex;
+    justify-content:space-between;
+    flex-wrap: wrap;
+    gap: 5px;
+  } 
+  
+  .buttons {
+     width: 50px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  aside {
+    width: 100%;
+    flex-wrap: wrap;
+    flex-direction: row;
+    display: flex;
+    height:auto;
+  }
+  
+  .text {
+    flex-wrap: wrap;
+  
+  }
+  img {
+    width: 150px;
+    height: auto;
+    flex-wrap: wrap;
+    
+}
+
+.first , .center , .end {
+  height: auto;
+}
+h2 {
+  flex-wrap: wrap;
+}
+}
